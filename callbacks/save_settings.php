@@ -10,6 +10,13 @@
 function save_pixtypes_settings( $values ){
 
 	check_admin_referer( 'pixtypes-save-settings' );
+	pixtypes_apply_theme_settings( $values );
+}
+
+/**
+ * Merge preferences from a verified settings form or the stored site options.
+ */
+function pixtypes_apply_theme_settings( $values ) {
 
 	if ( class_exists('wpgrade') ) {
 		$current_theme = wpgrade::shortname();

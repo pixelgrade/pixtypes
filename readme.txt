@@ -25,6 +25,7 @@ Note: This plugin is addressed to developers, it doesn't do nothing if it isn't 
 == Changelog ==
 
 = 2.0.3 =
+* Fixed an expired-link error on the first page load after a supported theme update.
 * Fixed formatted Pile project text losing quotes, backslashes or Unicode characters when saving or restoring revisions. This protects future saves. Previously lost text requires a known-good backup.
 
 = 2.0.2 =

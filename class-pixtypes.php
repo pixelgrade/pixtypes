@@ -712,8 +712,8 @@ class PixTypesPlugin {
 			if ( version_compare( wpgrade::themeversion(), $options['wpgrade_theme_version'], '!=' ) ) {
 				// the plugin will copy these options into it's own field
 				self::activate( false );
-				// end finally merge user's settings with the theme ones
-				save_pixtypes_settings( $options );
+				// This is an automatic refresh using stored values, not a settings form.
+				pixtypes_apply_theme_settings( $options );
 			}
 		}
 	}
